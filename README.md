@@ -42,3 +42,4 @@
 | [261130](./stage2/261130.md) | [FE] HTML                                           |      |
 | [261201](./stage2/261201.md) | [FE] CSS                                            |      |
 | [261202](./stage2/261202.md) | [FE] JavaScript                                     |      |
+| [261203](./stage2/261203.md) | [FE] JavaScript (2), JSON                           |      |
