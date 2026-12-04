@@ -43,3 +43,4 @@
 | [261201](./stage2/261201.md) | [FE] CSS                                            |      |
 | [261202](./stage2/261202.md) | [FE] JavaScript                                     |      |
 | [261203](./stage2/261203.md) | [FE] JavaScript (2), JSON                           |      |
+| [261204](./stage2/261204.md) | [FE] JavaScript와 HTML 연결하기, 비동기 처리        |      |
